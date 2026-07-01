@@ -1,0 +1,12 @@
+A controller that supports up to 6S lipo batteries + balance, xt60 connector
+NRF24L01 or CC1101 radio modules (pinouts are compatible)
+3 BLDC drivers - one of them a bit more advanced for weapon control
+    + outputs for other motors
+2 Relays for whatever the user chooses
+Opto coupled everything and gpios
+RGB LED for status and feedback
+Option for i2c oled screen like ssd1306
+and buzzer for audio feedback
+5V from buck converter
+3.3V from LDO
+Battery charging? - probably not
